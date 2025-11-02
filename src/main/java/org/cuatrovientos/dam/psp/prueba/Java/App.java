@@ -1,0 +1,22 @@
+package org.cuatrovientos.dam.psp.prueba.Java;
+
+/**
+ * Hello world!
+ *
+ */
+public class App
+{
+	public static void main(String[] args) {
+		 System.out.println("Inicio del trabajo pesado...");
+		 int hilos = Runtime.getRuntime().availableProcessors();
+		 System.out.print("Tienes esto de cpu :" + hilos);
+		 long contador = 0;
+		 while (true) { // bucle infinito para consumir CPU
+		 contador++;
+		 double x = Math.sin(contador) * Math.cos(contador);
+		 if (contador % 100_000_000 == 0) {
+		 System.out.println("Contador: " + contador);
+		 }
+		 }
+		 }
+}
